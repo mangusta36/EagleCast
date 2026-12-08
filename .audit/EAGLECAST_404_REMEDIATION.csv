@@ -1,0 +1,6 @@
+"reported class","affected URLs","local finding","remediation","status"
+"Not found (404)","13 aggregate only","no URL-level evidence","inspect export; preserve genuine 404","pending URL export"
+"Blocked other 4xx","1 aggregate only","no URL-level evidence","inspect exact status","pending URL export"
+"Redirect error","2 aggregate only","no URL-level evidence","inspect chain/destination","pending URL export"
+"Legacy commerce","/checkout, /shop, /product/*","relevant permanent redirects","preserve; do not recreate","implemented"
+"Synthetic unknown slug","one test","404 and not-found noindex","keep genuine 404","verified local"

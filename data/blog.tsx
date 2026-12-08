@@ -9,6 +9,7 @@ import { tivimateGuidePost } from "./blog-posts/tivimate-guide";
 import { vpnGuidePost } from "./blog-posts/vpn-guide";
 import { loginFormatsPost } from "./blog-posts/login-formats";
 import { mobileDataPost } from "./blog-posts/mobile-data";
+import { accessibilityPost, pictureQualityPost } from "./blog-posts/picture-quality-accessibility";
 
 export interface BlogTable {
   caption?: string;
@@ -32,6 +33,7 @@ export interface ArticleSection {
   table?: BlogTable;
   cta?: ArticleCta;
   image?: BlogImage;
+  subsections?: readonly { title: string; paragraphs: readonly string[] }[];
 }
 
 export interface BlogFaq {
@@ -87,6 +89,8 @@ const editorialAuthor = "EagleCast TV Editorial Team";
 export const blogPosts: readonly BlogPost[] = [
   loginFormatsPost,
   mobileDataPost,
+  pictureQualityPost,
+  accessibilityPost,
   {
     slug: "what-is-iptv",
     title: "What Is IPTV? How Internet Protocol Television Works in 2026",

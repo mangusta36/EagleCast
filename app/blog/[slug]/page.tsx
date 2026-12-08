@@ -243,6 +243,18 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     <p key={paragraph}>{renderRichText(paragraph)}</p>
                   ))}
                 </div>
+                {section.subsections?.map((subsection) => (
+                  <div key={subsection.title} className="mt-7">
+                    <h3 className="text-xl font-semibold leading-tight text-ink">
+                      {subsection.title}
+                    </h3>
+                    <div className="mt-3 space-y-4 text-base leading-8 text-ink-muted">
+                      {subsection.paragraphs.map((paragraph) => (
+                        <p key={paragraph}>{renderRichText(paragraph)}</p>
+                      ))}
+                    </div>
+                  </div>
+                ))}
                 {section.bullets ? (
                   <ul className="mt-6 space-y-3">
                     {section.bullets.map((item) => (

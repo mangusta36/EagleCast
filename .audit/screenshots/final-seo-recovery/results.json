@@ -1,0 +1,2594 @@
+{
+  "browser": "Chrome/147.0.7727.101",
+  "routes": 43,
+  "viewports": [
+    320,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "rows": [
+    {
+      "route": "/",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/free-trial",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/free-trial",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/free-trial",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/free-trial",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/free-trial",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/free-trial",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/about",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/about",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/about",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/about",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/about",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/about",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/services",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/services",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/services",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/services",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/services",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/services",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/pricing",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/pricing",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/pricing",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/pricing",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/pricing",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/pricing",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/reseller",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/reseller",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/reseller",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/reseller",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/reseller",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/reseller",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/contact",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 3
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/contact",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/login-help",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/login-help",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/login-help",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/login-help",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/login-help",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/login-help",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/portal-help",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/portal-help",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/portal-help",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/portal-help",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/portal-help",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/portal-help",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/faq",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/faq",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/faq",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/faq",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/faq",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/faq",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/privacy-policy",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/terms-and-conditions",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/refund-policy",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/refund-policy",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/refund-policy",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/refund-policy",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/refund-policy",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/refund-policy",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 21,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 21,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 16,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 16,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 15,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 15,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/diy-troubleshooting-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/getting-started-with-eaglecast-tv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/tutorials/catchup-and-replay-explained",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 11,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-login-formats-m3u-xtream-codes-portal",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 11,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/reduce-mobile-data-use-iptv-streaming",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 10,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 8,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 8,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-picture-quality-hdr-codecs-frame-rates",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 8,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 8,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 3
+    },
+    {
+      "route": "/blog/iptv-subtitles-closed-captions-accessibility",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 7,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 2,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-vs-cable-streaming",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 2,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 2,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/best-devices-for-iptv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-smart-tv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-fire-tv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/fix-iptv-buffering",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/internet-speed-for-iptv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/what-is-iptv-epg",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-reseller-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-choose-iptv-provider",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/iptv-playlist-formats-m3u-xtream-codes-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-optimize-home-network-for-iptv-streaming",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-watch-mlb-playoffs-2026",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-watch-nba-2026-27",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-pay-for-eaglecast-tv-subscription",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/is-eaglecast-tv-down",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/tivimate-iptv-player-setup-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/how-to-set-up-iptv-iphone-ipad-apple-tv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/ultimate-iptv-error-fixing-troubleshooting-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 1,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/do-you-need-vpn-for-iptv-isp-throttling-guide",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 2
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 390,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 0
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 768,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 4
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 1024,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    },
+    {
+      "route": "/blog/best-iptv-apps-comparison-tivimate-smarters-xciptv",
+      "width": 1920,
+      "h1": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "emptyBody": false,
+      "consoleErrors": 0,
+      "failedRequests": 1
+    }
+  ]
+}

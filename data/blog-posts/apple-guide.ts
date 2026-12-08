@@ -140,7 +140,7 @@ export const appleGuidePost: BlogPost = {
       id: "next-steps",
       title: "Finish with a real viewing test",
       paragraphs: [
-        "Watch long enough to cover normal navigation, a guide refresh, and more than one stream type. If the result is stable, add favorites and adjust one preference at a time. If it is not, record the device model, OS version, app name and version, connection type, exact message, and the time of the test.",
+        "Watch long enough to cover normal navigation, a guide refresh, and more than one stream type. If the result is stable, add favorites and adjust one preference at a time. If it is not, record the device model, OS version, app name and version, connection type, exact message, and the time of the test. For readable captions, audio description and spoken navigation, continue with the [accessibility guide](/blog/iptv-subtitles-closed-captions-accessibility).",
         "For network symptoms, continue with [home-network optimization](/blog/how-to-optimize-home-network-for-iptv-streaming). For login trouble, use [login help](/login-help). For a service-side check, follow the [status guide](/blog/is-eaglecast-tv-down).",
       ],
     },

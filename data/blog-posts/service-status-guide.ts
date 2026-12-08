@@ -90,7 +90,7 @@ export const serviceStatusGuidePost: BlogPost = {
         "Restart the modem and router, then retest the same stream.",
         "Try Ethernet if your device supports it.",
         "Compare the same device on another connection, such as a mobile hotspot, when practical.",
-        "Review the [internet speed guide](/blog/internet-speed-for-iptv) and [buffering guide](/blog/fix-iptv-buffering) if playback starts but keeps freezing.",
+        "Review the [internet speed guide](/blog/internet-speed-for-iptv) and [buffering guide](/blog/fix-iptv-buffering) if playback starts but keeps freezing. If playback is stable but the image looks soft or washed out, use the [picture quality guide](/blog/iptv-picture-quality-hdr-codecs-frame-rates) instead.",
       ],
     },
     {
